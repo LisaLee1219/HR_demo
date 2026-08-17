@@ -2,6 +2,8 @@
 
 一个可直接交付和演示的招聘画像澄清 Demo。它把 Hiring Manager 的模糊描述逐层转化为可观察、可验证的 Talent Specification，并用同一套标准对候选人进行证据化排序。
 
+在线演示：[https://lisalee1219.github.io/HR_demo/](https://lisalee1219.github.io/HR_demo/)
+
 ## 演示内容
 
 - 模糊词检测：识别“聪明、好奇、ownership、对 AI 敏感”等主观表达
